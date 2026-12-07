@@ -5,7 +5,6 @@ A lightweight, concurrent client-server communication system built in C++ that e
 ![C++](https://img.shields.io/badge/Language-C%2B%2B17-blue.svg)
 ![Networking](https://img.shields.io/badge/Sockets-POSIX%20%2F%20WinSock2-orange.svg)
 ![Architecture](https://img.shields.io/badge/Architecture-Client--Server-purple.svg)
-![License](https://img.shields.io/badge/License-MIT-brightgreen.svg)
 
 ---
 
